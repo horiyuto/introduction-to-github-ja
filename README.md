@@ -23,7 +23,7 @@ _1 時間以内で GitHub を使い始めましょう。_
 
 演習を自分のアカウントにコピーしたら、大好きな Octocat（Mona）が最初のレッスンを準備するまで **20 秒ほど** 待ってから、**ページを更新** してください。
 
-[![演習をコピー](https://img.shields.io/badge/%E6%BC%94%E7%BF%92%E3%82%92%E3%82%B3%E3%83%94%E3%83%BC-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/new?template_owner=horiyuto&template_name=introduction-to-github-ja&owner=%40me&name=skills-introduction-to-github-ja&description=Exercise:+GitHub+%E5%85%A5%E9%96%80&visibility=public)
+[![演習をコピー](https://img.shields.io/badge/%E6%BC%94%E7%BF%92%E3%82%92%E3%82%B3%E3%83%94%E3%83%BC-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/new?template_owner=horiyuto&template_name=introduction-to-github-ja&owner=%40me&name=skills-introduction-to-github-ja&description=%E6%BC%94%E7%BF%92:+GitHub+%E5%85%A5%E9%96%80&visibility=public)
 
 <details>
 <summary>うまくいかない場合は？ 🤷</summary><br/>
